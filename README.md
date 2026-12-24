@@ -68,6 +68,7 @@ The list is neutral: we include what people in the community actually use, whoev
 - [Data Bank](https://docs.sillytavern.app/usage/core-concepts/data-bank/) - Attach documents to a chat for retrieval.
 - [Sukino's Findings](https://rentry.org/Sukino-Findings) - Long, well-maintained index of roleplay frontends, models, presets and tips.
 - [PygmalionAI Wiki](https://wikia.schneedc.com/) - Community wiki on local models, frontends and roleplay setup.
+- [AI roleplay conversation tips](https://characteraibots.com/blog/ai-roleplay-tips-better-conversations) - Worked examples of opening a scene, giving the character a decision and redirecting a conversation out of character.
 
 ## Models and APIs
 
